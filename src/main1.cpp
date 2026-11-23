@@ -1,36 +1,8 @@
-// =====================================================================
-//  preflight.ino  --  THE CHECKLIST
-//  EVENT HORIZON PROPULSION LABS  ::  Vehicle Pre-Flight Checkout
-//  CESC 325L Lab 11
-//
-//  VEHICLE ID: #07 
-//
-//  This is the whole procedure, on one screen, in the order it runs.
-//  There is no hidden logic in this file: every line below is either a
-//  limit you set or a test you called for. The engineering is in
-//  myFunctions.ino; the decisions are here.
-//
-//  You own this file. You do not write functions in it.
-// =====================================================================
 
 #include <Arduino.h>
-
 #include "preflight.h"
 
-// ---------------------------------------------------------------------
-//  3.  THE CHECKLIST
-//
-//  AUTO     = the vehicle checks itself. No human needed.
-//  OPERATOR = a human must do something and the vehicle reads the result.
-//
-//  Every operator test waits for you to press RIGHT before anything
-//  moves. RIGHT means yes. Waiting means no.
-//
-//  Comment a line out and that subsystem is not tested. It will not
-//  appear on the health report, and the certificate will not mention
-//  it. "Not tested" is not the same as "passed": whatever you leave
-//  out here, you are choosing not to know.
-// ---------------------------------------------------------------------
+
 void setup() {
 
   beginCheckout();                             // power up + I2C roll call
